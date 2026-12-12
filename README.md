@@ -26,7 +26,7 @@ Measuring and charting the seafloor and water bodies.
 - [GDAL](https://pypi.org/project/GDAL/) - This is the PyPI library for [GDAL](https://github.com/OSGeo/gdal), a translator library for raster and vector geospatial data formats (Python, C/C++).
 - [PDAL](https://pypi.org/project/PDAL/) - This is the PyPI library for [PDAL](https://pdal.io/), a library for translating and manipulating point cloud data. It is very much like the GDAL library which handles raster and vector data (Python, C/C++).
 - [pktrigg/pyall](https://github.com/pktrigg/pyall) - A native Python reader for Kongsberg ALL file format (Python).
-- [valschmidt/kmall](https://github.com/valschmidt/kmall) - A native Python reader for Kongsberg KMALL file format. Note that there is also a fork [ausseabed/kmall](https://github.com/ausseabed/kmall) maintained by [ausseabed](https://github.com/ausseabed) (Python).
+- [valschmidt/kmall](https://github.com/valschmidt/kmall) - A native Python reader for Kongsberg KMALL file format (Python).
 - [pyxtf](https://github.com/oysstu/pyxtf) - A Python library for reading and writing eXtended Triton Format (XTF) files (Python).
 - [OpenNavigationSurface/BAG](https://github.com/OpenNavigationSurface/BAG) - The reference implementation for the BAG format maintained by [OpenNavigationSurface](https://github.com/OpenNavigationSurface). GDAL includes this reference implementation (Python, C/C++).
 - [hyo2_bag](https://github.com/hydroffice/hyo2_bag) - A [HydrOffice](https://github.com/hydroffice) library for the BAG format (Python).
